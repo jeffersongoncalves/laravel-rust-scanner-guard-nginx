@@ -10,9 +10,9 @@ keywords = ["laravel", "nginx", "security", "firewall", "denylist"]
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
-laravel-rust-scanner-guard = { git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard" }
+laravel-rust-scanner-guard = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard" }
 
 [dev-dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
-laravel-rust-visitor-fingerprint = { git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
+laravel-rust-visitor-fingerprint = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
